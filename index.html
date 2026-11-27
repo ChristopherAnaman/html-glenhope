@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Glenhope Catering Services: Ghanaian meals, local drinks, snacks, pastries, celebration cakes and event catering in Apam Junction, Ghana."
+    />
+    <title>Glenhope Catering Services | Food, Cakes & Events</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      TASTE · TRADITION · AFFORDABLE PRICES <span>Apam Junction, Ghana</span>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Glenhope home"
+        ><span class="brand-mark">GH</span
+        ><span
+          ><strong>GLENHOPE</strong><small>CATERING SERVICES</small></span
+        ></a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#food">Food menu</a
+        ><a href="#local-bar">Local bar</a><a href="#snacks">Snacks</a
+        ><a href="#cakes">Cakes</a><a href="#events">Event catering</a>
+        <a class="nav-cta" href="#booking">Book / Enquire</a>
+      </nav>
+      <button class="cart-button" id="cartOpen">
+        Enquiry basket <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO GLENHOPE CATERING SERVICES</p>
+          <h1>Made for sharing.<br /><em>Remembered for taste.</em></h1>
+          <p class="hero-text">
+            Discover traditional Ghanaian meals, refreshing local drinks,
+            freshly prepared snacks and beautifully made cakes. We also cater
+            for the moments that bring people together.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#food">Explore our menu</a
+            ><a class="button button-outline" href="#booking"
+              >Book our services</a
+            >
+          </div>
+          <p class="hero-note">
+            Weddings · Birthdays · Funerals · Parties · Church & corporate
+            events
+          </p>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="assets/jollof-rice.jpg"
+            alt="A freshly plated serving of jollof rice with chicken and vegetables"
+          />
+          <div class="hero-stamp">
+            <span>GH</span><small>MADE WITH CARE</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-categories">
+        <a href="#food"
+          ><span>01</span><strong>Traditional foods</strong
+          ><small>Ghanaian favourites</small></a
+        >
+        <a href="#local-bar"
+          ><span>02</span><strong>Local bar</strong
+          ><small>Refreshing drinks</small></a
+        >
+        <a href="#snacks"
+          ><span>03</span><strong>Snacks & pastries</strong
+          ><small>Savoury and sweet</small></a
+        >
+        <a href="#cakes"
+          ><span>04</span><strong>Cakes</strong
+          ><small>Flavours and sizes</small></a
+        >
+      </section>
+
+      <section class="section" id="food">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">GHANAIAN FAVOURITES</p>
+            <h2>Food menu</h2>
+          </div>
+          <p>
+            Comforting, familiar dishes for everyday meals, family gatherings
+            and special occasions. Select a meal to add it to your enquiry.
+          </p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="assets/jollof-rice.jpg"
+              alt="Ghana-style jollof rice served with chicken"
+            />
+            <div class="product-info">
+              <span class="tag">Rice dish</span>
+              <h3>Jollof Rice</h3>
+              <p>
+                Fragrant rice cooked in a rich tomato and pepper base, served as
+                a satisfying Ghanaian favourite. Ask about available protein and
+                sides.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Jollof Rice">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/fried-rice.jpg"
+              alt="Fried rice with vegetables and chicken"
+            />
+            <div class="product-info">
+              <span class="tag">Rice dish</span>
+              <h3>Fried Rice</h3>
+              <p>
+                Seasoned rice stir-fried with vegetables for a colourful,
+                flavourful meal. Suitable for individual orders and event
+                servings.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Fried Rice">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/banku-grilled-fish.jpg"
+              alt="Banku served with grilled fish and fresh pepper"
+            />
+            <div class="product-info">
+              <span class="tag">Traditional staple</span>
+              <h3>Banku & Tilapia</h3>
+              <p>
+                A classic fermented corn-and-cassava dough staple. Enjoy it with
+                fish and pepper or ask the team which accompaniments are
+                available.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Banku">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/fufu-soup.jpg"
+              alt="Fufu served with a bowl of Ghanaian soup"
+            />
+            <div class="product-info">
+              <span class="tag">Traditional staple</span>
+              <h3>Fufu & Light Soup</h3>
+              <p>
+                Soft, pounded cassava-and-plantain fufu paired with a comforting
+                light soup. Ask about the available soup and protein options.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Fufu & Light Soup">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section tinted" id="local-bar">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TRADITIONAL REFRESHMENTS</p>
+            <h2>Local bar</h2>
+          </div>
+          <p>
+            Give your guests a taste of local refreshment. Drinks can be
+            discussed as individual orders or as part of a local bar setup for
+            your event.
+          </p>
+        </div>
+        <div class="product-grid drinks-grid">
+          <article class="product-card">
+            <img src="assets/sobolo.jpg" alt="Deep red chilled sobolo drink" />
+            <div class="product-info">
+              <span class="tag">Hibiscus drink</span>
+              <h3>Sobolo</h3>
+              <p>
+                A chilled hibiscus-based drink with a deep ruby colour and a
+                refreshing, gently spiced flavour.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Sobolo">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/asaana.jpg" alt="Creamy pale local grain drink" />
+            <div class="product-info">
+              <span class="tag">Traditional drink</span>
+              <h3>Asaana</h3>
+              <p>
+                A traditional Ghanaian caramelised-maize drink, known for its
+                toasted flavour and smooth, refreshing finish.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Asaana">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/burkina.jpg" alt="Chilled creamy Burkina drink" />
+            <div class="product-info">
+              <span class="tag">Millet drink</span>
+              <h3>Burkina</h3>
+              <p>
+                A creamy millet-based local drink, often enjoyed chilled. Ask
+                about serving sizes and availability.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Burkina">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/pineapple-ginger.jpg"
+              alt="Fresh pale yellow citrus and ginger drink"
+            />
+            <div class="product-info">
+              <span class="tag">Local refreshment</span>
+              <h3>Lamugine</h3>
+              <p>
+                A refreshing ginger-based local drink with a lively, aromatic
+                taste, served chilled when available.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Lamugine">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/pineapple-ginger.jpg"
+              alt="Fresh pineapple juice"
+            />
+            <div class="product-info">
+              <span class="tag">Fruit drink</span>
+              <h3>Pineapple Juice</h3>
+              <p>
+                A bright, fruity pineapple refreshment for guests, parties and
+                event drink stations.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Pineapple Juice">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/pineapple-ginger.jpg"
+              alt="Pineapple and ginger juice"
+            />
+            <div class="product-info">
+              <span class="tag">Fruit drink</span>
+              <h3>Pineapple & Ginger Juice</h3>
+              <p>
+                A fruity blend with a warming ginger note, ideal for a lively
+                non-alcoholic refreshment option.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Pineapple & Ginger Juice">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="service-note">
+          <strong>Planning a local bar for an event?</strong
+          ><span
+            >Explore the per-head packages and included drinks and delicacies
+            below.</span
+          ><a href="#events">View local bar packages ↗</a>
+        </div>
+      </section>
+
+      <section class="section" id="snacks">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SAVOURY BITES & SWEET TREATS</p>
+            <h2>Snacks & pastries</h2>
+          </div>
+          <p>
+            From golden pastry parcels to crunchy bites and party favourites,
+            browse the snack selection shown in the Glenhope menu.
+          </p>
+        </div>
+        <div class="snack-subheading">
+          <h3>Savoury pastries & bites</h3>
+          <p>
+            Great for meetings, parties, refreshment tables and packed snack
+            orders.
+          </p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="assets/meat-pie.jpg"
+              alt="Golden baked meat pie cut open to show its filling"
+            />
+            <div class="product-info">
+              <span class="tag">Baked pastry</span>
+              <h3>Meat Pie</h3>
+              <p>
+                A golden, flaky pastry with a savoury meat filling. A handy,
+                satisfying option for snack boxes and event refreshment tables.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Meat Pie">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/chicken-pie.jpg" alt="Golden chicken pie pastry" />
+            <div class="product-info">
+              <span class="tag">Baked pastry</span>
+              <h3>Chicken Pie</h3>
+              <p>
+                A crisp, golden pastry filled with a savoury chicken mixture,
+                suitable for parties and individual snack orders.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Chicken Pie">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/sausage-rolls.jpg"
+              alt="Golden sausage rolls on a serving board"
+            />
+            <div class="product-info">
+              <span class="tag">Baked pastry</span>
+              <h3>Sausage Rolls</h3>
+              <p>
+                Seasoned sausage wrapped in crisp pastry and baked until golden.
+                An easy-to-serve favourite for gatherings.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Sausage Rolls">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/spring-rolls-samosas.jpg"
+              alt="Spring rolls and samosas served with dipping sauce"
+            />
+            <div class="product-info">
+              <span class="tag">Party snacks</span>
+              <h3>Spring Rolls</h3>
+              <p>
+                Light, crisp pastry rolls with a savoury filling. Ideal for
+                party platters and assorted snack packs.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Spring Rolls">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/spring-rolls-samosas.jpg"
+              alt="Golden samosas with dipping sauce"
+            />
+            <div class="product-info">
+              <span class="tag">Party snacks</span>
+              <h3>Samosas</h3>
+              <p>
+                Golden triangular pastries with a savoury filling, perfect for
+                sharing at events and celebrations.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Samosas">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/spring-rolls-samosas.jpg"
+              alt="A savoury quiche with a golden crust"
+            />
+            <div class="product-info">
+              <span class="tag">Baked savoury</span>
+              <h3>Quiche</h3>
+              <p>
+                A savoury baked pastry with a crisp crust and soft filling. Ask
+                about available varieties and order sizes.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Quiche">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="snack-subheading second">
+          <h3>Crunchy snacks & sweet treats</h3>
+          <p>For casual snacking, dessert tables and assorted party packs.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="assets/donuts.jpg"
+              alt="Assorted ring doughnuts with chocolate and sugar toppings"
+            />
+            <div class="product-info">
+              <span class="tag">Sweet treat</span>
+              <h3>Donuts</h3>
+              <p>
+                Soft, sweet doughnuts finished with a choice of simple or
+                decorated toppings, subject to availability.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Donuts">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/sausage-rolls.jpg"
+              alt="Golden baked chips and snack bites"
+            />
+            <div class="product-info">
+              <span class="tag">Crunchy snack</span>
+              <h3>Baked Chips</h3>
+              <p>
+                A crisp snack option listed on the Glenhope menu, suitable for
+                snack packs and event servings.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Baked Chips">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/spring-rolls-samosas.jpg"
+              alt="Crispy fried snack bites"
+            />
+            <div class="product-info">
+              <span class="tag">Crunchy snack</span>
+              <h3>Fried Chips</h3>
+              <p>
+                A crunchy, savoury snack choice for sharing or adding to an
+                assorted refreshment order.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Fried Chips">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/donuts.jpg"
+              alt="Assorted small sweet baked treats"
+            />
+            <div class="product-info">
+              <span class="tag">Local sweet</span>
+              <h3>Nkate Cake</h3>
+              <p>
+                A traditional peanut-based sweet snack, listed among the local
+                bar delicacies for event packages.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Nkate Cake">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img
+              src="assets/donuts.jpg"
+              alt="Round golden bofrot dough balls"
+            />
+            <div class="product-info">
+              <span class="tag">Local sweet</span>
+              <h3>Bofrot</h3>
+              <p>
+                Ghanaian fried dough balls with a soft centre and lightly crisp
+                outside, a familiar treat for guests.
+              </p>
+              <div class="product-bottom">
+                <span class="price-note">Price on enquiry</span
+                ><button class="add-button" data-add="Bofrot">
+                  Add to enquiry
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section cake-section" id="cakes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">GLENDO'S SWEET TOOTH</p>
+            <h2>Cakes & cupcakes</h2>
+          </div>
+          <p>
+            Choose a cake style, flavour, size and number of layers. Custom cake
+            designs and dessert orders can be discussed with the team.
+          </p>
+        </div>
+        <div class="cake-feature-grid">
+          <article class="cake-feature">
+            <img
+              src="assets/vanilla-cake.jpg"
+              alt="Elegant vanilla celebration cake decorated with berries"
+            />
+            <div>
+              <span class="tag">Celebration cakes</span>
+              <h3>Custom celebration cakes</h3>
+              <p>
+                Made for birthdays, weddings, anniversaries and other special
+                occasions. Cake designs can be discussed when placing an
+                enquiry.
+              </p>
+            </div>
+          </article>
+          <article class="cake-feature">
+            <img
+              src="assets/red-velvet-cupcakes.jpg"
+              alt="Red velvet cupcakes with cream frosting"
+            />
+            <div>
+              <span class="tag">Cupcakes</span>
+              <h3>Cupcakes for every occasion</h3>
+              <p>
+                Individual cupcakes for dessert tables, parties and gifting. Ask
+                about single-flavour or mixed-flavour selections.
+              </p>
+            </div>
+          </article>
+          <article class="cake-feature">
+            <img
+              src="assets/chocolate-cake.jpg"
+              alt="Chocolate celebration cake with chocolate frosting"
+            />
+            <div>
+              <span class="tag">Cake flavours</span>
+              <h3>Choose your flavour</h3>
+              <p>
+                Vanilla, Chocolate, Red Velvet, Marble, Lemon, Coconut,
+                Strawberry or Fruit Cake.
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="price-area">
+          <div>
+            <p class="eyebrow">PUBLISHED CAKE PRICE GUIDE</p>
+            <h3>Cake sizes & layer pricing</h3>
+            <p class="price-intro">
+              The prices below are taken from the supplied Glenhope cake price
+              flyer.
+            </p>
+          </div>
+          <div class="price-table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Size</th>
+                  <th>1 layer</th>
+                  <th>2 layers</th>
+                  <th>3 layers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>6-inch</th>
+                  <td>GH₵230</td>
+                  <td>GH₵440</td>
+                  <td>GH₵570</td>
+                </tr>
+                <tr>
+                  <th>8-inch</th>
+                  <td>GH₵280</td>
+                  <td>GH₵530</td>
+                  <td>GH₵740</td>
+                </tr>
+                <tr>
+                  <th>10-inch</th>
+                  <td>GH₵430</td>
+                  <td>GH₵680</td>
+                  <td>GH₵830</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="flavour-panel">
+          <div>
+            <h3>Available cake flavours</h3>
+            <p>
+              Vanilla · Chocolate · Red Velvet · Marble · Lemon · Coconut ·
+              Strawberry · Fruit Cake
+            </p>
+          </div>
+          <div>
+            <h3>Cupcake flavours</h3>
+            <p>Vanilla · Chocolate · Red Velvet · Mixed Flavours</p>
+          </div>
+        </div>
+        <p class="menu-disclaimer">
+          Prices are shown in Ghana cedis (GH₵). Confirm design requirements,
+          availability and final pricing with Glenhope before placing an order.
+        </p>
+      </section>
+
+      <section class="section event-section" id="events">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SERVICE FOR YOUR SPECIAL DAY</p>
+            <h2>Local bar event packages</h2>
+          </div>
+          <p>
+            Per-head packages for weddings, birthdays, funerals, parties, church
+            events and corporate functions.
+          </p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card bronze">
+            <span>BRONZE</span><strong>GH₵20</strong><small>per head</small>
+            <ul>
+              <li>Full local bar setup</li>
+              <li>2 varieties of local beverages</li>
+              <li>2 delicacies</li>
+            </ul>
+            <a href="#booking" data-package="Bronze">Enquire about Bronze</a>
+          </article>
+          <article class="package-card silver">
+            <span>SILVER</span><strong>GH₵25</strong><small>per head</small>
+            <ul>
+              <li>Full local bar setup</li>
+              <li>3 varieties of local beverages</li>
+              <li>3 delicacies</li>
+            </ul>
+            <a href="#booking" data-package="Silver">Enquire about Silver</a>
+          </article>
+          <article class="package-card gold">
+            <span>GOLD</span><strong>GH₵35</strong><small>per head</small>
+            <ul>
+              <li>Full local bar setup</li>
+              <li>4 varieties of local beverages</li>
+              <li>4 delicacies</li>
+            </ul>
+            <a href="#booking" data-package="Gold">Enquire about Gold</a>
+          </article>
+          <article class="package-card diamond">
+            <span>DIAMOND</span><strong>GH₵45</strong><small>per head</small>
+            <ul>
+              <li>Full local bar setup</li>
+              <li>5 varieties of local beverages</li>
+              <li>5 delicacies</li>
+            </ul>
+            <a href="#booking" data-package="Diamond">Enquire about Diamond</a>
+          </article>
+          <article class="package-card platinum">
+            <span>PLATINUM</span><strong>GH₵60</strong><small>per head</small>
+            <ul>
+              <li>Full local bar setup</li>
+              <li>Customized cups</li>
+              <li>5 varieties of local beverages</li>
+              <li>5 delicacies</li>
+            </ul>
+            <a href="#booking" data-package="Platinum"
+              >Enquire about Platinum</a
+            >
+          </article>
+        </div>
+        <p class="menu-disclaimer">
+          Transportation cost is charged separately. Package details and rates
+          are based on the supplied local bar package flyer.
+        </p>
+      </section>
+
+      <section class="booking-section" id="booking">
+        <div class="booking-intro">
+          <p class="eyebrow">LET'S PLAN SOMETHING SPECIAL</p>
+          <h2>Make an enquiry<br /><em>or book our services.</em></h2>
+          <p>
+            Tell us what you would like to order or share the details of your
+            event. The Glenhope team can confirm availability, quantities and
+            final pricing.
+          </p>
+          <div class="contact-lines">
+            <p>
+              ☎ <a href="tel:+233543361515">054 336 1515</a> /
+              <a href="tel:+233249857627">024 985 7627</a>
+            </p>
+            <p>
+              ✉
+              <a href="mailto:mansahgray11@gmail.com">mansahgray11@gmail.com</a>
+            </p>
+            <p>⌖ Apam Junction, Ghana</p>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-title">
+            <span>ENQUIRY DETAILS</span>
+            <h3>What can we prepare for you?</h3>
+          </div>
+          <div class="form-row">
+            <label
+              >Your name<input
+                name="name"
+                required
+                placeholder="Full name" /></label
+            ><label
+              >Phone number<input
+                name="phone"
+                required
+                type="tel"
+                placeholder="Your contact number"
+            /></label>
+          </div>
+          <div class="form-row">
+            <label
+              >Service<select name="service" id="serviceSelect" required>
+                <option value="">Choose a service</option>
+                <option>Food menu</option>
+                <option>Local bar drinks</option>
+                <option>Snacks & pastries</option>
+                <option>Cake order</option>
+                <option>Local bar event package</option>
+                <option>General enquiry</option>
+              </select></label
+            ><label
+              >Event / delivery date<input name="date" type="date"
+            /></label>
+          </div>
+          <div class="form-row">
+            <label
+              >Guests / quantity<input
+                name="quantity"
+                type="number"
+                min="1"
+                placeholder="e.g. 50" /></label
+            ><label
+              >Package or cake size<input
+                name="package"
+                id="packageInput"
+                placeholder="If applicable"
+            /></label>
+          </div>
+          <label
+            >Order or event details<textarea
+              name="details"
+              id="detailsInput"
+              rows="4"
+              placeholder="List the food, drinks, snacks, cake flavour, design or event requirements..."
+            ></textarea>
+          </label>
+          <button class="button button-gold form-submit" type="submit">
+            Prepare enquiry <span>↗</span>
+          </button>
+          <div class="form-message" id="formMessage" role="status"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">GH</span
+        ><span
+          ><strong>GLENHOPE</strong><small>CATERING SERVICES</small></span
+        ></a
+      >
+      <p>Taste tradition at affordable prices.</p>
+      <div class="footer-links">
+        <a href="#food">Food</a><a href="#local-bar">Local bar</a
+        ><a href="#snacks">Snacks</a><a href="#cakes">Cakes</a
+        ><a href="#booking">Enquiries</a>
+      </div>
+      <small
+        >© <span id="year"></span> Glenhope Catering Services · Apam Junction,
+        Ghana</small
+      >
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay">
+      <aside class="cart-drawer" aria-label="Enquiry basket">
+        <div class="cart-head">
+          <div>
+            <span class="eyebrow">YOUR SELECTION</span>
+            <h3>Enquiry basket</h3>
+          </div>
+          <button id="cartClose" aria-label="Close basket">×</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+          <p class="empty-cart">
+            Your basket is empty. Add products to prepare an enquiry.
+          </p>
+        </div>
+        <div class="cart-foot">
+          <p>Product prices will be confirmed by the Glenhope team.</p>
+          <button class="button button-gold" id="sendBasket">
+            Continue to enquiry
+          </button>
+        </div>
+      </aside>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
